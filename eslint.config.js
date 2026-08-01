@@ -8,9 +8,6 @@ export default defineConfig([
     files: ['**/*.{js,mjs,cjs}'],
     plugins: { js },
     extends: ['js/recommended', eslintConfigPrettier],
-    languageOptions: { globals: globals.browser },
-    rules: {
-      'prefer-const': 'warn',
-    },
+    languageOptions: { globals: globals.browser, ...globals.jest },
   },
 ]);
